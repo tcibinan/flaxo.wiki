@@ -59,17 +59,6 @@ Hints:
 - Codacy access token could be generated in [codacy account settings](https://app.codacy.com/account/apiTokens).
 - Moss user id can be received through mailing registration or it can be found in several github gists.
 
-### Frontend temporary configuration
-
-Currently, `frontend/src/main/kotlin/org/flaxo/frontend/Configuration.kt` should be
-configured manually.
-
-```kotlin
-object Configuration {
-    const val SERVER_URL = "http://actual/rest/url"
-}
-```
-
 ### npm
 
 Node.js npm should be installed to build flaxo's frontend.
@@ -84,7 +73,7 @@ and [travis cli client](https://github.com/travis-ci/travis.rb#installation) ins
 On unix systems installation could look like the following.
 ```bash
 sudo apt-get install ruby-full gcc libffi-dev make
-gem install travis -v 1.8.8 --no-rdoc --no-ri
+gem install travis -v 1.8.8
 ```
 
 To ensure the installation's finished successfully, type `travis` in a terminal 
