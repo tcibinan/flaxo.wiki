@@ -1,6 +1,6 @@
 # Getting started
 
-To deploy flaxo application in your environment you can use docker compose mechanism 
+To deploy flaxo application in your environment you can use the following approach
 1. Create Github OAuth App and collect its `id` and `secret`.
 2. Install `docker` and `docker-compose` tools.
 3. Clone flaxo repository.
