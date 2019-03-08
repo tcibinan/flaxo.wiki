@@ -1,9 +1,71 @@
 # Build from sources
 
-To build the app and run all tests.
+## Environment
+
+### Build environment
+
+Prerequisites:
+- 3 Github accounts
+- one of the github accounts should be authorized in [travis](https://travis-ci.org)
+- the same github account should be authorized in [codacy](https://codacy.com)
+
+| Variable | Description |
+|---|---|
+| GITHUB_USER1_NAME | First account github nickname. |
+| GITHUB_USER1_TOKEN | First account github access token. |
+| TRAVIS_USER1_TOKEN | First account travis access token. |
+| CODACY_USER1_TOKEN | First account codacy access token. |
+| GITHUB_USER2_TOKEN | Second account github access token. |
+| GITHUB_USER3_TOKEN | Third account github access token. |
+
+Hints:
+- Github access tokens should have `repo`, `delete_repo` scopes. It can be generated in [github settings](https://github.com/settings/tokens).
+- Travis access token could be retrieved from travis cli or it can be found in [travis profile](https://travis-ci.org/profile).
+- Codacy access token could be generated in [codacy account settings](https://app.codacy.com/account/apiTokens).
+
+### Production environment
+
+Prerequisites:
+- Github OAuth App
+- [node.js + npm](https://nodejs.org/en/download/) installed
+- [ruby](https://www.ruby-lang.org/en/documentation/installation/) installed
+- [travis cli client](https://github.com/travis-ci/travis.rb#installation) installed
+- python installed
+ 
+| Variable | Description |
+|---|---|
+| REST_URL | Outer flaxo REST api endpoint. F.e. `http://localhost:8080/rest`. |
+| GITHUB_ID | Github OAuth App id. |
+| GITHUB_SECRET | Github OAuth App secret. |
+| GITHUB_WEB_HOOK_URL | `$REST_URL/github/hook`. |
+| TRAVIS_WEB_HOOK_URL | `$REST_URL/travis/hook`. |
+| MOSS_USER_ID | Moss system userid. |
+| POSTGRES_USER | PostgreSQL user name. |
+| POSTGRES_PASSWORD | PostgreSQL user password. |
+| POSTGRES_DB | PostgreSQL database name. |
+| data_dir | PostgreSQL database mount path. |
+
+Hints:
+- Github OAuth app can be created in [github developer settings](https://github.com/settings/developers).
+- Moss user id can be received through [mailing registration](https://theory.stanford.edu/~aiken/moss/).
+- Flaxo database runs in a container. This way `data_dir` is used to store database files in the host machine's directory rather then in a container's one.
+
+## Building and testing
+
+To build the app and run all tests with preconfigured build environment.
 
 ```bash
 ./gradlew build
+```
+
+## Getting everything up and running
+
+After the production environment is preconfigured then all flaxo services can be launched one by one.
+
+To run production database.
+```bash
+cd docker/docker-compose
+docker-compose up postgres
 ```
 
 To run backend.
@@ -15,46 +77,3 @@ To run frontend at 8088 port [http://localhost:8088](http://localhost:8088).
 ```bash
 ./gradlew runFrontend
 ```
-
-## Environment
-
-Everything described below was developed and tested only on linux-based systems 
-and may not work at all on windows.
-
-*All options which are not required are used only in integration tests.*
-
-Prerequisites:
-- Github OAuth App - **required**
-- [node.js + npm](https://nodejs.org/en/download/) installed - **required**
-- [ruby](https://www.ruby-lang.org/en/documentation/installation/) installed - **required**
-- [travis cli client](https://github.com/travis-ci/travis.rb#installation) installed - **required**
-- 3 Github accounts
-- One of github accounts should be authorized in [travis](https://travis-ci.org)
-- The same github account should be authorized in [codacy](https://codacy.com)
-
-### Environment variables
-
-To run the application and integration tests you should set several system variables.
- 
-| Variable | Description |
-|---|---|
-| REST_URL | **required**. Outer rest url. |
-| GITHUB_ID | **required**. Github OAuth App id. |
-| GITHUB_SECRET | **required**. Github OAuth App secret. |
-| GITHUB_WEB_HOOK_URL | **required**. Github web hook redirect url `REST_URL/github/hook`. |
-| TRAVIS_WEB_HOOK_URL | **required**. Travis web hook redirect url `REST_URL/travis/hook`. |
-| MOSS_USER_ID | **required**. Moss system userid. |
-| GITHUB_USER1_NAME | First account github nickname. |
-| GITHUB_USER1_TOKEN | First account github access token. |
-| TRAVIS_USER1_TOKEN | First account travis access token. |
-| CODACY_USER1_TOKEN | First account codacy access token. |
-| GITHUB_USER2_TOKEN | Second account github access token. |
-| GITHUB_USER3_TOKEN | Third account github access token. |
-
-Hints:
-
-- Github id and secret are parameters of your Github OAuth App.
-- Github access tokens should have `repo`, `delete_repo` scopes. It can be generated in [github account developer settings](https://github.com/settings/tokens).
-- Travis access token could be retrieved from travis cli or it can be found in [travis profile](https://travis-ci.org/profile).
-- Codacy access token could be generated in [codacy account settings](https://app.codacy.com/account/apiTokens).
-- Moss user id can be received through mailing registration or it can be found in several github gists.
