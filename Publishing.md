@@ -1,5 +1,3 @@
-# Publishing
-
 Flaxo is a system which consists of several independent services. Each one of them has its own docker image.
 
 - backend server, [flaxo/backend](https://hub.docker.com/r/flaxo/backend)
