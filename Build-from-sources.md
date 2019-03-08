@@ -1,5 +1,3 @@
-# Build from sources
-
 ## Environment
 
 ### Build environment
