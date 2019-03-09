@@ -35,8 +35,6 @@ Prerequisites:
 | REST_URL | Outer flaxo REST api endpoint. F.e. `http://localhost:8080/rest`. |
 | GITHUB_ID | Github OAuth App id. |
 | GITHUB_SECRET | Github OAuth App secret. |
-| GITHUB_WEB_HOOK_URL | `$REST_URL/github/hook`. |
-| TRAVIS_WEB_HOOK_URL | `$REST_URL/travis/hook`. |
 | MOSS_USER_ID | Moss system userid. |
 | POSTGRES_USER | PostgreSQL user name. |
 | POSTGRES_PASSWORD | PostgreSQL user password. |
