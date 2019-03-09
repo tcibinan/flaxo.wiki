@@ -18,7 +18,7 @@ To deploy flaxo application in your environment you can use the following approa
 | data_dir | Database files directory path. |
 | logs_dir | Flaxo logs directory path. |
 
-If you have `docker` and `docker-compose` installed then you can follow the list of the commands below. Notice that you should replace all parameters `${...}` with actual values. The latest flaxo release can be found [here](https://github.com/tcibinan/flaxo/releases).
+If you have `docker` and `docker-compose` installed then you can follow the list of the commands below. Notice that you should replace all parameters `${...}` with actual values. The latest flaxo release can be found [here](https://github.com/tcibinan/flaxo/releases). Please notice that flaxo release should be specified without `v` prefix, f.e. `0.1.9`.
 
 ```
 export tag=${FLAXO_RELEASE}
