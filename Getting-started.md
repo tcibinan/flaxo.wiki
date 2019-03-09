@@ -10,8 +10,6 @@ To deploy flaxo application in your environment you can use the following approa
 | REST_URL | Flaxo external rest endpoint which will be used by flaxo frontend and some integrated external services. F.e. `http://localhost:8080/rest`.|
 | GITHUB_ID | Your Github OAuth App id. |
 | GITHUB_SECRET | Your Github OAuth App secret. |
-| GITHUB_WEB_HOOK_URL | Flaxo github webhook url which will be used by github. It is `$REST_URL`/github/hook. |
-| TRAVIS_WEB_HOOK_URL | Flaxo travis webhook url which will be used by travis. It is `$REST_URL`/travis/hook. |
 | MOSS_USER_ID | Moss system user id that can be retrieved using email registration process. More info can be found [here](https://theory.stanford.edu/~aiken/moss/).|
 | POSTGRES_USER | PostgreSQL user name. |
 | POSTGRES_PASSWORD | PostgreSQL user password. |
@@ -32,8 +30,6 @@ cd docker/compose
 echo "REST_URL=${REST_URL}" >> .env
 echo "GITHUB_ID=${GITHUB_ID}" >> .env
 echo "GITHUB_SECRET=${GITHUB_SECRET}" >> .env
-echo "GITHUB_WEB_HOOK_URL=${GITHUB_WEB_HOOK_URL}" >> .env
-echo "TRAVIS_WEB_HOOK_URL=${TRAVIS_WEB_HOOK_URL}" >> .env
 echo "MOSS_USER_ID=${MOSS_USER_ID}" >> .env
 echo "POSTGRES_USER=${POSTGRES_USER}" >> .env
 echo "POSTGRES_PASSWORD=${POSTGRES_PASSWORD}" >> .env
