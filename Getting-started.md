@@ -24,7 +24,7 @@ If you have `docker` and `docker-compose` installed then you can follow the list
 export tag=${FLAXO_RELEASE}
 git clone https://github.com/tcibinan/flaxo.git
 cd flaxo
-git checkout tags/$tag
+git checkout $tag
 
 cd docker/compose
 echo "REST_URL=${REST_URL}" >> .env
