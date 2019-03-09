@@ -58,10 +58,10 @@ To build the app and run all tests with preconfigured build environment.
 
 After the production environment is preconfigured then all flaxo services can be launched one by one.
 
-To run production database.
+To run production database at 5433 port.
 ```bash
 cd docker/docker-compose
-docker-compose up postgres
+docker-compose run -p 5433:5432 postgres
 ```
 
 To run backend.
