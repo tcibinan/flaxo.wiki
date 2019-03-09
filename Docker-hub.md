@@ -1,3 +1,6 @@
+[![Docker Cloud Build Status Frontend](https://img.shields.io/docker/cloud/build/flaxo/frontend.svg?label=frontend%20docker%20build)](https://hub.docker.com/r/flaxo/frontend)
+[![Docker Cloud Build Status Backend](https://img.shields.io/docker/cloud/build/flaxo/backend.svg?label=backend%20docker%20build)](https://hub.docker.com/r/flaxo/backend)
+
 Flaxo is a system which consists of several independent services. Each one of them has its own docker image.
 
 - backend server, [flaxo/backend](https://hub.docker.com/r/flaxo/backend)
