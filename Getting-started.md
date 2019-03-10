@@ -15,28 +15,18 @@ To deploy flaxo application in your environment you can use the following approa
 | POSTGRES_USER | PostgreSQL user name. |
 | POSTGRES_PASSWORD | PostgreSQL user password. |
 | POSTGRES_DB | PostgreSQL database name. |
-| tag | Flaxo release to launch. |
+| tag | Flaxo release to launch. The latest flaxo release can be found [here](https://github.com/tcibinan/flaxo/releases) and it should be specified without `v` prefix. |
 | data_dir | Database files directory path. |
 | logs_dir | Flaxo logs directory path. |
 
-If you have `docker` and `docker-compose` installed then you can follow the list of the commands below. Notice that you should replace all parameters `${...}` with actual values. The latest flaxo release can be found [here](https://github.com/tcibinan/flaxo/releases). Please notice that flaxo release should be specified without `v` prefix, f.e. `0.1.10`.
+You can follow the list of the commands below to deploy the app. 
 
 ```
-export tag=${FLAXO_RELEASE}
+export tag=0.1.10
 git clone https://github.com/tcibinan/flaxo.git
 cd flaxo
 git checkout $tag
 
 cd docker/compose
-echo "REST_URL=${REST_URL}" >> .env
-echo "GITHUB_ID=${GITHUB_ID}" >> .env
-echo "GITHUB_SECRET=${GITHUB_SECRET}" >> .env
-echo "MOSS_USER_ID=${MOSS_USER_ID}" >> .env
-echo "POSTGRES_USER=${POSTGRES_USER}" >> .env
-echo "POSTGRES_PASSWORD=${POSTGRES_PASSWORD}" >> .env
-echo "POSTGRES_DB=${POSTGRES_DB}" >> .env
-echo "tag=${tag}" >> .env
-echo "data_dir=${data_dir}" >> .env
-echo "logs_dir=${logs_dir}" >> .env
 docker-compose up
 ```
