@@ -1,6 +1,7 @@
 To deploy flaxo application in your environment you can use the following approach:
 
 1. Create Github OAuth App and collect its `id` and `secret`.
+2. Retrieve MOSS `userid` following the instructions from [the official site](https://theory.stanford.edu/~aiken/moss/).
 2. Install `docker` and `docker-compose` tools.
 3. Clone flaxo repository.
 4. Configure several environment variables in the following repository file `docker/compose/.env`.
@@ -18,7 +19,7 @@ To deploy flaxo application in your environment you can use the following approa
 | data_dir | Database files directory path. |
 | logs_dir | Flaxo logs directory path. |
 
-If you have `docker` and `docker-compose` installed then you can follow the list of the commands below. Notice that you should replace all parameters `${...}` with actual values. The latest flaxo release can be found [here](https://github.com/tcibinan/flaxo/releases). Please notice that flaxo release should be specified without `v` prefix, f.e. `0.1.9`.
+If you have `docker` and `docker-compose` installed then you can follow the list of the commands below. Notice that you should replace all parameters `${...}` with actual values. The latest flaxo release can be found [here](https://github.com/tcibinan/flaxo/releases). Please notice that flaxo release should be specified without `v` prefix, f.e. `0.1.10`.
 
 ```
 export tag=${FLAXO_RELEASE}
