@@ -25,7 +25,7 @@ You can follow the list of the commands below to deploy the app.
 export tag=0.1.10
 git clone https://github.com/tcibinan/flaxo.git
 cd flaxo
-git checkout $tag
+git checkout v$tag
 
 cd docker/compose
 docker-compose up
