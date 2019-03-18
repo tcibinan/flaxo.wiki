@@ -16,6 +16,7 @@ To deploy flaxo application in your environment you can use the following approa
 | POSTGRES_PASSWORD | PostgreSQL user password. |
 | POSTGRES_DB | PostgreSQL database name. |
 | tag | Flaxo release to launch. The latest flaxo release can be found [here](https://github.com/tcibinan/flaxo/releases) and it should be specified without `v` prefix. |
+| data2graph_tag | data2graph release to launch. The latest data2graph release can be found [here](https://github.com/tcibinan/data2graph/releases) and it should be specified without `v` prefix. |
 | data_dir | Database files directory path. |
 | logs_dir | Flaxo logs directory path. |
 
