@@ -64,6 +64,12 @@ cd docker/docker-compose
 docker-compose run -p 5433:5432 postgres
 ```
 
+To run data2graph at 8088 port.
+```bash
+cd docker/docker-compose
+docker-compose up data2graph
+```
+
 To run backend.
 ```bash
 ./gradlew bootRun
