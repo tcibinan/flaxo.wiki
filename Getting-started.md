@@ -23,7 +23,7 @@ To deploy flaxo application in your environment you can use the following approa
 You can follow the list of the commands below to deploy the app. 
 
 ```
-export tag=0.2
+export tag=0.3
 git clone https://github.com/tcibinan/flaxo.git
 cd flaxo
 git checkout v$tag
