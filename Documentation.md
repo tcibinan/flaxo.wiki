@@ -1,0 +1,1 @@
+Please use the latest Flaxo documentation at [https://flaxo.readthedocs.io/en/latest/](https://flaxo.readthedocs.io/en/latest/).
